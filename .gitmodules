@@ -1,6 +1,6 @@
 [submodule "packages/addonRPC"]
 	path = packages/addonRPC
-	url = https://github.com/AClon314/js-rpc.git
+	url = https://github.com/AClon314/addonRPC.git
 [submodule "packages/polyterm-js"]
 	path = packages/polyterm-js
 	url = https://github.com/AClon314/polyterm-js.git
