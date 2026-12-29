@@ -5,5 +5,8 @@
 	path = packages/polyterm-js
 	url = https://github.com/AClon314/polyterm-js.git
 [submodule "packages/niri-layout-js"]
-	path = packages/niri-layout-js
-	url = https://github.com/AClon314/niri-layout.git
+	path = packages/pipe-layout
+	url = https://github.com/AClon314/pipe-layout.git
+[submodule "packages/layer-layout"]
+	path = packages/layer-layout
+	url = https://github.com/AClon314/layer-layout.git

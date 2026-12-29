@@ -4,11 +4,12 @@ Umbrella workspace aggregating the `addonRPC` JavaScript/TypeScript package ecos
 
 ## Packages
 
-| Submodule path | Upstream repo | Role / Roadmap |
+| Submodule path | Upstream repo | Role |
 | --- | --- | --- |
 | `packages/addonRPC` | `AClon314/addonRPC` | Zero-dep dual-mode RPC & Magnet Model plugin hub (`@addonrpc/addonrpc`) |
+| `packages/layer-layout` | `AClon314/layer-layout` | Zero-dep semi-infinite auto-expanding canvas & stacked layer layout engine (`@addonrpc/layer-layout`) |
+| `packages/pipe-layout` | `AClon314/pipe-layout` | Spatial scrolling tiled pipe layout built on `@addonrpc/layer-layout` |
 | `packages/polyterm-js` | `AClon314/polyterm-js` | Zero-dep cross-runtime terminal surface, ANSI, image, input & Fresh/xterm adapters |
-| `packages/niri-layout-js` | `AClon314/niri-layout` *(planned split → `pipe-layout` + `layer-layout`)* | Spatial scrolling tiled layout + stack layer manager |
 
 ## Setup
 
