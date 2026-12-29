@@ -1,0 +1,9 @@
+[submodule "packages/addonRPC"]
+	path = packages/addonRPC
+	url = https://github.com/AClon314/js-rpc.git
+[submodule "packages/polyterm-js"]
+	path = packages/polyterm-js
+	url = https://github.com/AClon314/polyterm-js.git
+[submodule "packages/niri-layout-js"]
+	path = packages/niri-layout-js
+	url = https://github.com/AClon314/niri-layout.git
