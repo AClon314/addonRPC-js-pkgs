@@ -16,3 +16,12 @@ Umbrella workspace aggregating the `addonRPC` JavaScript/TypeScript package ecos
 ```bash
 git submodule update --init --recursive
 ```
+
+## Interop Example (`addonRPC` × `layer-layout` × `pipe-layout`)
+
+Builtin packages compose via static subpath imports + tree-shaking (`@addonrpc/layer-layout` + `PIPE_NODE_SPEC`), while external/cross-boundary plugins connect through optional zero-dep `./rpc` subpaths (`@addonrpc/layer-layout/rpc` and `@niri-layout/core/rpc`):
+
+```bash
+bun run examples/layout-addonrpc-demo.ts
+bun test examples/layout-addonrpc-demo.test.ts
+```
